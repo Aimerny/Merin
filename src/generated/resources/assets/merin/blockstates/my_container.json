@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "merin:block/my_container"
+    }
+  }
+}
